@@ -245,7 +245,9 @@
                  Plots the calculated regression line. 'k-' is shorthand for a Black Solid Line (k stands for black in printing/plotting terms, - = solid line). Thus both curves are plotted on the same graph. <br></p>
             </div>
             <div class="card">
-                <h2>2. Wave superposition</h2>
+             <img src="Screenshot 2026-02-08 112716.png" alt="Data Visualization" class="box-image">
+            <div class="card">
+                <h2>3. Wave superposition</h2>
                 <img src="Screenshot 2026-02-08 213017.png" alt="Data Visualization" class="box-image">
                 <p>Line3: Creates an array of 100 evenly spaced numbers to serve as the coordinates along the horizontal axis. The sequence starts at 0 and ends exactly at 3*np.pi (which is 3× 3.14159 =9.42). Looking closely at the graph's horizontal axis, you can see the plotted line stops right around 9.4.<br> 
                 Line 4: y the vertical coordinate.<br> 
@@ -255,7 +257,7 @@
                 Line 5: This single command tells Matplotlib to draw the exact same data (x, y) twice on the graph using two completely different visual styles, layering them on top of each other.  'r.' = Red Dots ;  'b-' = Blue Solid Line.</p>
             </div>
             <div class="card">
-                <h2>3. Using Arange and Zip</h2>
+                <h2>4. Using Arange and Zip</h2>
                 <img src="Screenshot 2026-02-08 225057.png" alt="Data Visualization" class="box-image">
                 <p>Line 2: np.arange stands for "array range". It is NumPy's version of Python's built-in range() function, but instead of returning a basic list of integers, it returns a high-performance NumPy array (a mathematical vector). <br> 
                 The syntax relies on three positional parameters: np.arange(start, stop, step) <br> 
