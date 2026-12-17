@@ -224,7 +224,7 @@
             <div class="card">
                 <h2>1.Least Squares</h2>
                 <img src="Screenshot 2026-02-08 124349.png" alt="Data Visualization" class="box-image">
-                <p>Line1: This imports everything (*) from pylab, a module that combines NumPy (for math/arrays) and Matplotlib (for plotting) into a single namespace.<br> 
+                <p>Line1: This imports everything (*) from pylab, a module that combines NumPy (for math/arrays) and Matplotlib (for plotting) into a single namespace.But pylab import * is an older style rarely used in modern JupyterLab code. pylab and wildcard imports (import *) have been strongly discouraged in Python/Matplotlib for years<br> 
                 Line2-3: These lines create two Python lists containing your data points. X holds the independent variables (inputs) and Y holds the dependent variables (outputs). Each pair (e.g., (0.0, 0.1), (1.0, 0.9)) represents a coordinate point on a graph.<br>
                 Line4-5: Converts the standard lists into NumPy arrays (vectors). Standard Python lists can't do direct math (e.g., you can't multiply two lists together). Converting them to arrays unlocks "element-wise" math, allowing Python to multiply or add entire arrays at once.<br> 
                 Line6-7: Computes the total sum of all elements in X (sum X) and all elements in Y(sum Y). These lines are much cleaner than using zip( ) . <br> 
